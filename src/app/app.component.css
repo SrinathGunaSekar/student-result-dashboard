@@ -1,0 +1,78 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+.container{
+
+    width:90%;
+    margin:auto;
+    text-align:center;
+
+}
+
+h1{
+
+    color:#1976d2;
+}
+
+.buttons{
+
+    margin:20px;
+}
+
+button{
+
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    background:#1976d2;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+
+    background:#125ea8;
+}
+
+.topper{
+
+    background:#ffe082;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:30px;
+}
+
+.card-container{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    padding:20px;
+}
+
+.pass{
+
+    background:green;
+    color:white;
+    padding:5px 10px;
+    border-radius:5px;
+}
+
+.fail{
+
+    background:red;
+    color:white;
+    padding:5px 10px;
+    border-radius:5px;
+}
